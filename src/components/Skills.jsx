@@ -42,7 +42,7 @@ const Skills = () => {
                             <div className="skill-item"><i className="devicon-express-original colored" style={{ color: 'white' }}></i>
                                 <span>Express</span>
                             </div>
-                            <div className="skill-item"><i className="devicon-python-plain colored"></i> <span>Python</span></div>
+                            <div className="skill-item"><i className="devicon-spring-original colored"></i> <span>Spring Boot</span></div>
                             <div className="skill-item"><span>🔌</span> <span>RESTful APIs</span></div>
                         </div>
                     </div>

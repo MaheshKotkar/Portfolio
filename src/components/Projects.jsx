@@ -1,4 +1,5 @@
 import React from 'react';
+import campusCareLogo from '../assets/CampusCare Logo.jpg';
 import forumHubLogo from '../assets/FORUMHUB LOGO.jpg';
 import thumblifyLogo from '../assets/THUMBLIFY LOGO.jpg';
 import smartMedLogo from '../assets/SMARTMED SCHEDULER LOGO.jpg';
@@ -19,6 +20,26 @@ const Projects = () => {
                     <p className="section-subtitle">Some of my recent work</p>
                 </div>
                 <div className="projects-grid">
+                    <div className="project-card">
+                        <img
+                            src={campusCareLogo}
+                            alt="CampusCare - Smart Campus Complaint & Maintenance Management System" className="project-image" />
+                        <div className="project-content">
+                            <h3 className="project-title">CampusCare</h3>
+                            <p className="project-description">CampusCare is a centralized web platform designed to digitize and streamline campus maintenance operations. Students can report facility issues—such as damaged equipment, water leakage, or electrical faults—with photo evidence. Administrators review and assign tickets to maintenance personnel, while role-based Spring Security (JWT), complaint status history, and in-app notifications ensure complete accountability and traceability.</p>
+                            <div className="project-tech">
+                                <span className="tech-tag">React</span>
+                                <span className="tech-tag">Java</span>
+                                <span className="tech-tag">Spring Boot</span>
+                                <span className="tech-tag">Spring Security</span>
+                                <span className="tech-tag">JWT</span>
+                                <span className="tech-tag">MySQL</span>
+                            </div>
+                            <div className="project-links">
+                                <a href="https://github.com/MaheshKotkar/Smart-Campus-Complaint-System-Frontend" target="_blank" rel="noopener noreferrer" className="project-link project-link-github">GitHub →</a>
+                            </div>
+                        </div>
+                    </div>
                     <div className="project-card">
                         <img
                             src={forumHubLogo}

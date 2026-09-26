@@ -17,7 +17,7 @@ const About = () => {
                     <div className="about-text">
                         <h3>Turning Ideas Into Reality</h3>
                         <p>
-                            Hi 👋 I’m Mahesh, a Third-year Engineering student at VIT Pune who genuinely enjoys building things with code and turning ideas into working products.
+                            Hi 👋 I’m Mahesh, a Final-year Engineering student at VIT Pune who genuinely enjoys building things with code and turning ideas into working products.
                         </p>
                         <p>
                             I specialize in Java and Web Development, and I also have a basic understanding of Machine Learning concepts. I’ve worked on applications ranging from community platforms and academic systems to intelligent, data-driven solutions. Through hackathons, internships, and real-world projects, I’ve developed a strong foundation in problem-solving, clean code practices, and scalable system design.

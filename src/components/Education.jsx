@@ -35,7 +35,7 @@ const Education = () => {
                         <h3 className="education-degree">B.Tech in Information Technology</h3>
                         <div className="education-school">Vishwakarma Institute of Technology, Pune</div>
                         <div className="education-score-container">
-                            <div className="education-score">CGPA: 9.03</div>
+                            <div className="education-score">CGPA: 9.17</div>
                         </div>
                     </div>
                 </div>

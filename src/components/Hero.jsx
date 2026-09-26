@@ -1,5 +1,4 @@
 import React, { useState, useEffect } from 'react';
-import resume from '../assets/Mahesh_Kotkar_Resume.pdf';
 import Logo from './Logo';
 
 const Hero = () => {
@@ -46,7 +45,14 @@ const Hero = () => {
                     digital experiences that make a difference.
                 </p>
                 <div className="hero-cta">
-                    <a href={resume} download="Mahesh_Kotkar_Resume.pdf" className="btn btn-primary">Download Resume</a>
+                    <a
+                        href="https://drive.google.com/file/d/1TnZoJSPgCZx9YLWG_qaD7dmgqmIk3s3V/view"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="btn btn-primary"
+                    >
+                        View Resume
+                    </a>
                     <button className="btn btn-secondary" onClick={() => scrollToSection('contact')}>Contact Me</button>
                 </div>
             </div>
