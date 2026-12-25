@@ -46,7 +46,7 @@ const Hero = () => {
                 </p>
                 <div className="hero-cta">
                     <a
-                        href="https://drive.google.com/file/d/1TnZoJSPgCZx9YLWG_qaD7dmgqmIk3s3V/view"
+                        href="https://drive.google.com/file/d/1Y-_w2aPkP0U9wLwX5SXZwc39lmr71H4o/view?usp=sharing"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="btn btn-primary"

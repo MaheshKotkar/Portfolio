@@ -688,6 +688,26 @@ section {
   line-height: 1.6;
 }
 
+.experience-bullets {
+  color: rgba(255, 255, 255, 0.7);
+  line-height: 1.7;
+  padding-left: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.experience-bullets li::marker {
+  color: var(--primary);
+}
+
+.experience-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1.2rem;
+}
+
 /* Education Section */
 .education-grid {
   display: grid;

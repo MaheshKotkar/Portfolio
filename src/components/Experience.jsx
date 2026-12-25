@@ -13,6 +13,40 @@ const Experience = () => {
                 <div className="experience-timeline">
                     <div className="experience-item">
                         <div className="experience-content">
+                            <h3 className="experience-title">Project Intern</h3>
+                            <div className="experience-company">Grape Master Private Limited, Nashik</div>
+                            <div className="experience-period">Feb 2026 - May 2026</div>
+                            <div className="experience-type">Internship type: Project Internship (Remote)</div>
+                            <ul className="experience-bullets">
+                                <li>Collaborated in a 5-member team to design and develop a production-ready field staff management platform for agricultural crop consultants.</li>
+                                <li>Engineered features for tracking field consultant activities, recording farmer and plot-level observations, and capturing advisory recommendations with real-time image uploads and GPS tagging.</li>
+                                <li>Implemented automated daily activity report generation and an admin dashboard for performance monitoring, regional coverage, and analytics.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div className="experience-item">
+                        <div className="experience-content">
+                            <h3 className="experience-title">Project Intern</h3>
+                            <div className="experience-company">Atlas Copco Group, Pune</div>
+                            <div className="experience-period">Jan 2026 - Jun 2026</div>
+                            <div className="experience-type">Internship type: Project Internship (Remote)</div>
+                            <ul className="experience-bullets">
+                                <li>Developed MechCal, a Python–Flask engineering calculator platform supporting automated formula evaluation, document processing, and PDF report generation.</li>
+                                <li>Implemented dynamic calculators, persistent calculation history, and role-based access control (RBAC) for structured multi-user workflows.</li>
+                            </ul>
+                            <div className="experience-tech">
+                                <span className="tech-tag">Python</span>
+                                <span className="tech-tag">Flask</span>
+                                <span className="tech-tag">SQLAlchemy</span>
+                                <span className="tech-tag">SQLite</span>
+                                <span className="tech-tag">JavaScript</span>
+                                <span className="tech-tag">openpyxl</span>
+                                <span className="tech-tag">pdfplumber</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div className="experience-item">
+                        <div className="experience-content">
                             <h3 className="experience-title">Java Developer Intern</h3>
                             <div className="experience-company">CodSoft</div>
                             <div className="experience-period">Jan 2025 - Feb 2025</div>
@@ -75,10 +109,10 @@ const Experience = () => {
                             </div>
                             <h3 className="achievement-card-title">Dsa Problem Solving</h3>
                             <div className="achievement-badge leetcode">
-                                <span className="badge-emoji">🎯</span> 400+ Problems
+                                <span className="badge-emoji">🎯</span> 600+ Problems
                             </div>
                             <p className="achievement-description">
-                                Solved over 400+ competitive programming problems on the platform like LeetCode, focusing on Data Structures and Algorithms.
+                                Solved over 600+ competitive programming problems on the platform like LeetCode, focusing on Data Structures and Algorithms.
                             </p>
                             <div className="achievement-year">Ongoing</div>
                         </div>
